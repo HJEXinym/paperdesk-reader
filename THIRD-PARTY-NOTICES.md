@@ -18,3 +18,8 @@ https://huggingface.co/Second-Dawn-Lab/owll-language-packs
 https://huggingface.co/facebook/m2m100_418M
 权重由 myDubber 转换为 CTranslate2 INT8 格式，按 MIT 分发。
 https://huggingface.co/mydubber-org/m2m100-418M-ct2-int8
+
+安装包附带 CTranslate2 运行组件，模型权重由用户按需从发布方下载。
+腾讯 Hy-MT3 与哔哩哔哩 Index 的官方 GGUF 权重按各模型仓库所列 Apache-2.0 条款使用。
+TranslateGemma 由 Google 提供，用户在官方页面接受 Gemma Terms of Use 后自行下载。
+GGUF 推理使用用户自行安装和选择的 llama.cpp，不随阅读器附带。
